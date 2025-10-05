@@ -1,0 +1,10 @@
+# Video preprocessing list
+# Format: One video ID or URL per line
+# Lines starting with # are comments
+
+# Example videos (already tested)
+dQw4w9WgXcQ  # Rick Astley - Never Gonna Give You Up
+
+# Add your videos below:
+# https://www.youtube.com/watch?v=VIDEO_ID
+# VIDEO_ID

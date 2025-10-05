@@ -1,0 +1,7 @@
+{
+  "devDependencies": {
+    "@types/node": "^24.6.1",
+    "@vitejs/plugin-react": "^5.0.4",
+    "vite": "^7.1.7"
+  }
+}

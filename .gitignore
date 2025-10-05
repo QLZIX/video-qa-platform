@@ -1,0 +1,97 @@
+# Environment variables (SENSITIVE - DO NOT COMMIT)
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Passwords and secrets
+**/cookies/*.txt
+**/cookies/*.json
+!backend/cookies/README.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+pip-log.txt
+.tox/
+.coverage
+.pytest_cache/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Frontend build
+frontend/dist/
+frontend/.vite/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary files
+/tmp/
+*.tmp
+*.bak
+*.log
+
+# Database volumes
+postgres_data/
+redis_data/
+*.db
+*.sqlite
+
+# Docker
+docker-compose.override.yml
+
+# SSL certificates (SENSITIVE - DO NOT COMMIT)
+nginx/ssl/*.pem
+nginx/ssl/*.key
+*.crt
+*.key
+
+# Test files
+rapidapi_response.json
+test_rapidapi*.py
+test_video_details.py
+test_subtitle_endpoint.py
+!backend/tests/
+
+# Claude Code
+.claude/
+.clinerules
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# mypy
+.mypy_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
